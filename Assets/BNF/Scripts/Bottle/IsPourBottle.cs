@@ -7,7 +7,7 @@ namespace BNF.Scripts.Bottle
 {
     [RequireComponent(typeof(VRCPickup))]
     [RequireComponent(typeof(BottleMain))]
-    public class CheckBottleSlope : UdonSharpBehaviour
+    public class IsPourBottle : UdonSharpBehaviour
     {
         public bool isOpened;
         public bool isSloped;

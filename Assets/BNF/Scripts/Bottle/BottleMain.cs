@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace BNF.Scripts.Bottle
 {
-    [RequireComponent(typeof(CheckBottleSlope))]
+    [RequireComponent(typeof(IsPourBottle))]
     public class BottleMain : UdonSharpBehaviour
     {
         public int bottleId;
