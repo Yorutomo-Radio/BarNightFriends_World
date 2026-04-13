@@ -86,3 +86,6 @@ crashlytics-build.properties
 
 # Idea
 .idea
+
+# 外部Assets
+/Assets/AtaraxiaProject
